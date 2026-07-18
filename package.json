@@ -1,0 +1,16 @@
+{
+  "name": "frankie-roborock-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bash ./start.sh",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check speak.js && node --check robot/roborock_mirobo.js && node --check robot/robot_context.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

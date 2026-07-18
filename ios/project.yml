@@ -1,0 +1,19 @@
+name: RoborockEyesApp
+options:
+  minimumXcodeGenVersion: 2.38.0
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+targets:
+  RoborockEyesApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: RoborockEyesApp
+        excludes: [README.md, Info.plist]
+    info:
+      path: RoborockEyesApp/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.frankie.roborockeyes
+        GENERATE_INFOPLIST_FILE: NO
